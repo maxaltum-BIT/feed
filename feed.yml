@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-04-01 12:00">
+  <shop>
+    <name>Школа фитнеса</name>
+    <company>Школа фитнеса</company>
+    <url>https://школа-фитнеса.рф</url>
+
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+
+    <categories>
+      <category id="1">Образование</category>
+    </categories>
+
+    <offers>
+
+      <offer id="1">
+        <name>Курс фитнес тренера с дипломом</name>
+        <url>https://школа-фитнеса.рф</url>
+        <price>29900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <description>Обучение на фитнес тренера с нуля. Получите диплом, практику и готовую профессию.</description>
+      </offer>
+
+      <offer id="2">
+        <name>Онлайн курс фитнес тренера</name>
+        <url>https://школа-фитнеса.рф</url>
+        <price>19900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <description>Освойте профессию фитнес тренера онлайн. Обучение из любой точки с поддержкой наставника.</description>
+      </offer>
+
+      <offer id="3">
+        <name>Интенсив фитнес тренера за 2 месяца</name>
+        <url>https://школа-фитнеса.рф</url>
+        <price>24900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <description>Ускоренный курс подготовки фитнес тренеров. Быстрый старт в профессии.</description>
+      </offer>
+
+      <offer id="4">
+        <name>Повышение квалификации фитнес тренера</name>
+        <url>https://школа-фитнеса.рф</url>
+        <price>14900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <description>Курс для действующих тренеров. Улучшите навыки и увеличьте доход.</description>
+      </offer>
+
+    </offers>
+  </shop>
+</yml_catalog>
